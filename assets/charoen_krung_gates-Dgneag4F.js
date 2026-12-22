@@ -1,0 +1,1 @@
+import{t as e}from"./arch-77KXGSmL.js";var t=e(`charoen_krung_gates`,5.2,.75,!0);export{t as default};

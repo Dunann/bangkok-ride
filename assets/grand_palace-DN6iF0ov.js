@@ -1,0 +1,1 @@
+import{c as e,l as t,n}from"./palace-CKssJA5p.js";var r=-590,i=150,a={id:`grand_palace`,radius:130,build(a,o){for(let e of[o.solid,o.glass])e.push().translate(590,0,-150);n(o.solid,o.glass,a),e(o.solid,(e,t,n,a,s,c)=>o.prop(e,t-r,n,a-i,s,c),a);for(let e of[o.solid,o.glass])e.pop();t(o,r,i,a)}};export{a as default};

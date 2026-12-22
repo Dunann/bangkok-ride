@@ -1,0 +1,19 @@
+{
+ "source": "sunflowers_puresky",
+ "environment": "env.hdr",
+ "background": "background.webp",
+ "sunDirection": [
+  0.5828,
+  0.5736,
+  0.5756
+ ],
+ "sunElevationDegrees": 35.0,
+ "sunAzimuthDegrees": 134.6,
+ "exposure": 1.3957,
+ "skyMean": [
+  0.3783,
+  0.4183,
+  0.4217
+ ],
+ "note": "background is sRGB, already exposed; env is linear radiance without the sun disc"
+}

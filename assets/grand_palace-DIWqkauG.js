@@ -1,0 +1,1 @@
+import{c as e,l as t,n}from"./palace-CBNHGfh9.js";const r=-590,i={id:`grand_palace`,radius:130,build(i,a){for(let e of[a.solid,a.glass])e.push().translate(590,0,-150);n(a.solid,a.glass,i),e(a.solid,(e,t,n,i,o,s)=>a.prop(e,t-r,n,i-150,o,s),i);for(let e of[a.solid,a.glass])e.pop();t(a,r,150,i)}};export{i as default};

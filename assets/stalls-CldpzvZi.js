@@ -1,0 +1,1 @@
+export{t as MARKET,n as STOOLS,r as WALK,i as clearance,a as default,o as nearestRoad,s as places,c as street}from"./stalls-B2TrGqdj.js";

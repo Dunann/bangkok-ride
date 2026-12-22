@@ -1,0 +1,1 @@
+import{n as e}from"./plan-CYYU24Zj.js";function t(t,n){if(t<-815||t>-311||n<-155||n>472)return!1;let r=!1;for(let i=0,a=e.length-1;i<e.length;a=i++){let[o,s]=e[i],[c,l]=e[a];s>n!=l>n&&t<(c-o)*(n-s)/(l-s)+o&&(r=!r)}return r}export{t};

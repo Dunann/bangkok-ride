@@ -1,0 +1,1 @@
+import{t as e}from"./part-ZyKr-yHd.js";var t=e(`grand_palace_walls_7`,6);export{t as default};

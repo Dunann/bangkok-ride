@@ -1,0 +1,1 @@
+import{r as e,t}from"./halls-DK7uFKT5.js";var n=-45,r=-72,i={id:`wat_arun_halls`,radius:86,build(i,a){a.solid.push().translate(45,0,72),e(a,i,n,r),a.solid.pop(),i<2&&t(a,`halls`,n,r)}};export{i as default};

@@ -1,0 +1,116 @@
+[
+ {
+  "family": "Anuphan",
+  "file": "Anuphan-400.woff2",
+  "weight": 400,
+  "use": "ui",
+  "style": "calm modern loopless"
+ },
+ {
+  "family": "Anuphan",
+  "file": "Anuphan-600.woff2",
+  "weight": 600,
+  "use": "ui",
+  "style": "calm modern loopless, semibold"
+ },
+ {
+  "family": "Kanit",
+  "file": "Kanit-800.woff2",
+  "weight": 800,
+  "use": "sign",
+  "style": "heavy geometric"
+ },
+ {
+  "family": "Prompt",
+  "file": "Prompt-600.woff2",
+  "weight": 600,
+  "use": "sign",
+  "style": "clean geometric"
+ },
+ {
+  "family": "Mitr",
+  "file": "Mitr-600.woff2",
+  "weight": 600,
+  "use": "sign",
+  "style": "rounded"
+ },
+ {
+  "family": "Itim",
+  "file": "Itim-400.woff2",
+  "weight": 400,
+  "use": "sign",
+  "style": "rounded handwritten"
+ },
+ {
+  "family": "Mali",
+  "file": "Mali-700.woff2",
+  "weight": 700,
+  "use": "sign",
+  "style": "childlike handwritten"
+ },
+ {
+  "family": "Sriracha",
+  "file": "Sriracha-400.woff2",
+  "weight": 400,
+  "use": "sign",
+  "style": "brush handwritten"
+ },
+ {
+  "family": "Pattaya",
+  "file": "Pattaya-400.woff2",
+  "weight": 400,
+  "use": "sign",
+  "style": "retro script"
+ },
+ {
+  "family": "Charm",
+  "file": "Charm-700.woff2",
+  "weight": 700,
+  "use": "sign",
+  "style": "traditional calligraphy"
+ },
+ {
+  "family": "Srisakdi",
+  "file": "Srisakdi-700.woff2",
+  "weight": 700,
+  "use": "sign",
+  "style": "old manuscript, ornate"
+ },
+ {
+  "family": "Chonburi",
+  "file": "Chonburi-400.woff2",
+  "weight": 400,
+  "use": "sign",
+  "style": "heavy high-contrast display"
+ },
+ {
+  "family": "Trirong",
+  "file": "Trirong-800.woff2",
+  "weight": 800,
+  "use": "sign",
+  "style": "traditional serif"
+ },
+ {
+  "family": "Bai Jamjuree",
+  "file": "BaiJamjuree-700.woff2",
+  "weight": 700,
+  "use": "sign",
+  "style": "squared technical"
+ },
+ {
+  "family": "Noto Serif TC",
+  "file": "NotoSerifTC-900.woff2",
+  "weight": 900,
+  "use": "chinese",
+  "style": "heavy Ming, gold shop boards",
+  "characters": "金行銀樓珠寶鑽石玉器足赤首飾找換當押燕窩官參茸藥房中西大堂國醫館診所補品蜂蜜鹿鞭靈芝冬蟲夏草茶葉莊茗鐵觀音普洱烏龍香片旅社酒店飯賓客棧餐室閣軒居園苑亭記號公司有限商總批發零售出入口貿易福祿壽喜財富貴吉祥如意平安康寧興隆昌盛達豐裕榮華恭賀新禧年利源廣進招納滿和氣生牌老字正宗陳林黃張李王吳蔡劉楊鄭謝郭洪邱曾廖賴徐周蘇呂江何蕭羅高潘簡朱鍾彭游詹胡施沈余盧梁趙顏柯翁魏孫戴肉丸麵粥粿條雞鴨鵝豬牛羊魚蝦蟹海鮮翅湯點心包餃糕餅糖果冰咖啡豆漿油米糧雜貨乾菜蔬水涼甜臘味燒滷蒸煮炒炸烤火鍋素食齋燭紙紮佛具神料衣棺木鐘錶眼鏡攝影印刷書局文布疋綢緞服裝鞋帽皮件五電機車輪胎材建築漆玻璃瓷傢俬家棉被毛巾百化妝洗染理髮美容牙科保險匯兌郵政學校會同鄉親善壇廟宮寺聖母關帝天后本頭媽伯爺祖師振南北東泰暹京潮州汕閩粵港澳星洲萬順成合益德信義仁勝麗光明亮盈冠亞第一上下前後左右門街路巷橋河山鳳虎麒麟鶴松竹梅蘭菊蓮荷春秋日月雲風雨雷雙全千億元到來迎歡臨惠顧請營業時間休息今開優特價減小吃道四季六七八九十"
+ },
+ {
+  "family": "LXGW WenKai TC",
+  "file": "LXGWWenKaiTC-700.woff2",
+  "weight": 700,
+  "use": "chinese",
+  "style": "brush-written regular script",
+  "characters": "金行銀樓珠寶鑽石玉器足赤首飾找換當押燕窩官參茸藥房中西大堂國醫館診所補品蜂蜜鹿鞭靈芝冬蟲夏草茶葉莊茗鐵觀音普洱烏龍香片旅社酒店飯賓客棧餐室閣軒居園苑亭記號公司有限商總批發零售出入口貿易福祿壽喜財富貴吉祥如意平安康寧興隆昌盛達豐裕榮華恭賀新禧年利源廣進招納滿和氣生牌老字正宗陳林黃張李王吳蔡劉楊鄭謝郭洪邱曾廖賴徐周蘇呂江何蕭羅高潘簡朱鍾彭游詹胡施沈余盧梁趙顏柯翁魏孫戴肉丸麵粥粿條雞鴨鵝豬牛羊魚蝦蟹海鮮翅湯點心包餃糕餅糖果冰咖啡豆漿油米糧雜貨乾菜蔬水涼甜臘味燒滷蒸煮炒炸烤火鍋素食齋燭紙紮佛具神料衣棺木鐘錶眼鏡攝影印刷書局文布疋綢緞服裝鞋帽皮件五電機車輪胎材建築漆玻璃瓷傢俬家棉被毛巾百化妝洗染理髮美容牙科保險匯兌郵政學校會同鄉親善壇廟宮寺聖母關帝天后本頭媽伯爺祖師振南北東泰暹京潮州汕閩粵港澳星洲萬順成合益德信義仁勝麗光明亮盈冠亞第一上下前後左右門街路巷橋河山鳳虎麒麟鶴松竹梅蘭菊蓮荷春秋日月雲風雨雷雙全千億元到來迎歡臨惠顧請營業時間休息今開優特價減小吃道四季六七八九十"
+ }
+]

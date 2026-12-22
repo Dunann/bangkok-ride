@@ -1,0 +1,1 @@
+import{r as e,t}from"./halls-DYjgk0Wb.js";const n={id:`wat_arun_halls`,radius:86,build(n,r){r.solid.push().translate(45,0,72),e(r,n,-45,-72),r.solid.pop(),n<2&&t(r,`halls`,-45,-72)}};export{n as default};

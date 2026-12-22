@@ -1,0 +1,16 @@
+{
+ "large": {
+  "color": "color.ktx2",
+  "detail": "detail_512.ktx2",
+  "cutout_color": "cutout_color.ktx2",
+  "cutout_detail": "cutout_detail_512.ktx2",
+  "signs": "signs.ktx2"
+ },
+ "small": {
+  "color": "color_512.ktx2",
+  "detail": "detail_512.ktx2",
+  "cutout_color": "cutout_color_512.ktx2",
+  "cutout_detail": "cutout_detail_512.ktx2",
+  "signs": "signs_512.ktx2"
+ }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if (!isSecureContext && /[a-z]\.[a-z]+$/.test(location.hostname)) location.protocol = 'https:'; // WebGPU needs https</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="description" content="Ride a scooter through old Bangkok, right in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4f8f'/%3E%3Cpath d='M6 9h20l-2 9H8z' fill='%23dfe9ee'/%3E%3Cpath d='M5 6h22v3H5z' fill='%23f0b42c'/%3E%3Cpath d='M8 18h16l1 6H7z' fill='%23c8323a'/%3E%3Ccircle cx='16' cy='21' r='2' fill='%23fff'/%3E%3Cpath d='M7 24h4v4H7zm14 0h4v4h-4z' fill='%23111'/%3E%3C/svg%3E">
+    <title>Ride a scooter through Bangkok</title>
+<link rel="preload" as="image" href="./opening.webp">
+<style>@font-face{font-family:Anuphan;font-weight:600;font-display:swap;src:url(fonts/Anuphan-600.woff2)format("woff2")}html,body{overscroll-behavior:none;background:#b9b6ab;height:100%;margin:0;overflow:hidden}#view{touch-action:none;outline:none;width:100%;height:100%;display:block;position:fixed;inset:0}#ui{pointer-events:none;position:fixed;inset:0}#cover{color:#fff;pointer-events:none;background:#c3cacd;font:600 clamp(44px,8vw,104px)/1.15 Anuphan,Leelawadee UI,Noto Sans Thai,system-ui,sans-serif;transition:opacity 1.4s;position:fixed;inset:0}#cover img{object-fit:cover;width:100%;height:100%;position:absolute}#cover div{text-shadow:0 2px 26px #14181b8c,0 1px 4px #14181b80;transition:opacity .7s;position:absolute;bottom:max(9vh,40px);left:max(6vw,26px)}#cover small{margin-left:.12em;font-size:.32em;display:block}#cover i{background:linear-gradient(90deg,#0000,#fff,#0000) 0 0/50% 100% no-repeat,#ffffff59;border-radius:2px;width:1.9em;height:3px;margin:.22em 0 0 .05em;animation:1.7s ease-in-out infinite run;display:block}#cover.off,#cover.off div{opacity:0}@keyframes run{0%{background-position:-100% 0,0 0}to{background-position:200% 0,0 0}}@media (prefers-reduced-motion:reduce){#cover i{animation:none}}</style>
+  <script type="module" crossorigin src="./assets/index-CZuNUG13.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three.core-DcirAeXd.js">
+  <link rel="modulepreload" crossorigin href="./assets/hour-CxZpxu_x.js">
+  <link rel="modulepreload" crossorigin href="./assets/earcut-D1vCzb0A.js">
+  <link rel="modulepreload" crossorigin href="./assets/mesh-B9rvIS3q.js">
+  <link rel="modulepreload" crossorigin href="./assets/night-BxLwdim0.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.webgpu-B7921nsm.js">
+  <link rel="modulepreload" crossorigin href="./assets/build-CJ1G6Qj2.js">
+  <link rel="modulepreload" crossorigin href="./assets/floors-V9m1uTv4.js">
+  <link rel="modulepreload" crossorigin href="./assets/ground-o8o8rKIc.js">
+  <link rel="modulepreload" crossorigin href="./assets/kit-DVixpNvG.js">
+  <link rel="modulepreload" crossorigin href="./assets/materials-D5vmbKXy.js">
+</head>
+<body>
+<canvas id="view" tabindex="0"></canvas>
+<div id="cover"><img src="./opening.webp" alt=""><div role="status"><span lang="th">กรุงเทพฯ</span><small>Bangkok, loading</small><i></i></div></div>
+<div id="ui"></div>
+<script>if (/[?&]time=evening/.test(location.search) || (!/[?&]time=/.test(location.search) && localStorage.getItem('time') === 'evening')) document.querySelector('#cover img').style.filter = 'brightness(0.36) saturate(1.3) hue-rotate(12deg)';</script>
+<script>if (/[?&](x|free|stage|lat)\b/.test(location.search) || sessionStorage.getItem('resume')) document.getElementById('cover').remove();</script>
+
+</body>
+</html>

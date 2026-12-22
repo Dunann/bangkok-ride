@@ -1,0 +1,1 @@
+var e=function(){if(typeof document<`u`){let e=new URLSearchParams(location.search).get(`time`);if(e===`evening`||e===`morning`)return e===`evening`;try{return localStorage.getItem(`time`)===`evening`}catch{return!1}}let{name:e,process:t}=globalThis;return t?t.env.EVENING===`1`:(e??``).split(`,`).includes(`evening`)}();export{e as t};

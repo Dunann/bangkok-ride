@@ -1,0 +1,1 @@
+import{n as e}from"./boats-DoKLDIaP.js";var t={name:`water`,protos:()=>e,build(){}};export{t as default};

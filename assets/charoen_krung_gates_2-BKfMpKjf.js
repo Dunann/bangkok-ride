@@ -1,0 +1,1 @@
+import{t as e}from"./arch-DuRI10FR.js";var t=e(`charoen_krung_gates_2`,7.45,0);export{t as default};

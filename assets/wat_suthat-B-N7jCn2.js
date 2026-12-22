@@ -1,0 +1,1 @@
+import{n as e,o as t,r as n,s as r,t as i}from"./parts-BYbdoixu.js";const a={id:`wat_suthat`,radius:88,build(a,o){t(o.solid,a),n(o.solid,a),e(o.solid,a);for(let[e,t,n]of[[30,-56,.8],[-34,-56,.7],[52,10,.8],[52,38,.7],[-52,40,.8],[51,-45,.6]])o.prop(`tree_broad_1`,e,.1,t,e,n);r(o,a),a<2&&i(o,`north`,0)}};export{a as default};
